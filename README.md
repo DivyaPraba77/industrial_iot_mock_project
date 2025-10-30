@@ -1,21 +1,16 @@
 # Industrial IoT Mock Project
 
-This project aims to simulate an industrial IoT environment for testing and development purposes.
+This project is a mock implementation of an Industrial Internet of Things (IIoT) system. It includes various components such as sensors, actuators, data processing modules, and network communication protocols. The project is designed to simulate a real-world IIoT environment with the following features:
 
-## Features
+- **Sensors and Actuators**: Simulated condition monitoring sensors (vibration, pressure, temperature) and actuators.
+- **Communication Protocols**: Implements OPC UA and MQTT for efficient data exchange.
+- **Data Processing**: Multi-threaded data processing for real-time analytics.
+- **Predictive Maintenance**: Machine learning-based analytics module for predictive maintenance.
 
-- Simulate IoT devices
-- Data collection and analysis
-- Predictive maintenance algorithms
+## Key Features
+- Asynchronous operations for efficient data handling.
+- Multi-threading for parallel data processing.
+- Predictive maintenance using machine learning models.
 
-## Setup
-
-1. Clone the repository.
-2. Install necessary dependencies.
-3. Run the simulation.
-
-## Development Plan
-
-- Implement device simulation
-- Develop data analysis modules
-- Integrate predictive maintenance features
+## Usage
+This project is intended for educational purposes and as a demonstration of IIoT concepts. It can be used as a foundation for developing more complex IIoT systems.
