@@ -14,3 +14,7 @@ This project is a mock implementation of an Industrial Internet of Things (IIoT)
 
 ## Usage
 This project is intended for educational purposes and as a demonstration of IIoT concepts. It can be used as a foundation for developing more complex IIoT systems.
+
+## Architecture Diagram
+
+An architecture diagram is available to illustrate the structure of the Industrial IoT Mock Project. You can view it [here](./architecture_diagram.md).
